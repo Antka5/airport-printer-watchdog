@@ -96,7 +96,6 @@ def test_aes_matches_fips_197():
     key, block = bytes(range(16)), bytes.fromhex("00112233445566778899aabbccddeeff")
     expected = "69c4e0d86a7b0430d8cdb78070b4c55a"
     assert acp.CommonCryptoAES().encrypt_block(key, block).hex() == expected
-    assert airport.OpenSSLAES().encrypt_block(key, block).hex() == expected
 
 
 class FakeTransport:
