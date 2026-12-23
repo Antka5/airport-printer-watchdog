@@ -1,0 +1,22 @@
+[project]
+name = "airport-printer-watchdog"
+version = "0.1.0"
+description = "Reboots an AirPort base station when its USB print server freezes"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "src/airport_printer_watchdog/_acp/LICENSE"]
+
+[project.scripts]
+airport-printer-watchdog = "airport_printer_watchdog.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["src/airport_printer_watchdog/_acp"]

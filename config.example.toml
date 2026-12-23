@@ -1,0 +1,19 @@
+[airport]
+host = "192.168.1.20"
+printer_port = 9100           # some AirPorts use 9101
+password_file = "airport.pw"  # relative to this file
+
+# Optional: check as soon as a job is waiting in this CUPS queue.
+# [cups]
+# url = "http://192.168.1.30:631"
+# queue = "Office"
+
+# Optional: these are the defaults.
+# [limits]
+# idle_check_hours = 6
+# minutes_between_reboots = 10
+# max_reboots_per_day = 4
+
+# Optional: the message is added as the last argument.
+# [notify]
+# command = ["curl", "https://ntfy.sh/your-topic", "-d"]

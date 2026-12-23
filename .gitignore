@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.pw
+config.toml
+state.json
+*.lock
+*.log
+dist/
