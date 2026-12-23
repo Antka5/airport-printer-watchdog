@@ -44,6 +44,10 @@ tool.
 
 AirPort Express A1392, firmware 7.8.1, HP LaserJet P2035. Reports for other models are welcome.
 
+The reboot code comes from the script I run at home. It cleared all 7 freezes so far, with the port
+back in under a minute. I haven't rebooted a real AirPort with this packaged version yet, only run
+`status`.
+
 ## Credits
 
 The AirPort protocol client comes from
